@@ -1,5 +1,3 @@
-
-
 Harsha Vardhan - PLAY ALL Python Tutorial for Beginners | In Depth
 
 https://www.youtube.com/playlist?list=PLakJfPXB-4bUNC7-qykIZVf5acCbkmSx4
@@ -24,9 +22,7 @@ Thetips4you
 
 https://www.youtube.com/channel/UCoOq-DtESvayx5yJE5H6-qQ/videos?app=desktop
 ----
-PUTTING JENKINS IN A DOCKER CONTAINER
 
-https://technology.riotgames.com/news/putting-jenkins-docker-container
 
 
 
